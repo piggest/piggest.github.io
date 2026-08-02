@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://piggest.github.io/sitemap.xml
+Sitemap: https://piggest.github.io/CocktailShelf/sitemap.xml
